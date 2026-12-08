@@ -1,5 +1,9 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<html lang="fr"><head>
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0a1a2f">
+<link rel="apple-touch-icon" href="icon-192.png">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>THIAM MÉTAL &amp; ALLUM-INOX</title>
 <style>
 :root{--bg:#0a3322;--card:#11502f;--bl:#1e8049;--gold:#f0922e;--gold2:#d9731a;--sil:#d5e6da;--ink:#0d2417;--pg:#f1f6f2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -880,4 +884,10 @@ setInterval(syUi,2000);
 addEventListener('online',()=>syncNow());
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncNow()});
 
-usersInit();lgInit();lock()</script></body></html>
+usersInit();lgInit();lock()</script>
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js");
+}
+</script>
+</body></html>
