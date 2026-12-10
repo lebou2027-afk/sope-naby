@@ -1,11 +1,11 @@
 {
-  "name": "THIAM METAL & ALLUM-INOX",
-  "short_name": "THIAM METAL",
-  "description": "Menuiserie Métallique - Aluminium - Inox - Dakar",
+  "name": "SOPE NABY - Quincaillerie La Solution",
+  "short_name": "SOPE NABY",
   "start_url": ".",
   "display": "standalone",
-  "background_color": "#0a1a2f",
-  "theme_color": "#0a1a2f",
+  "background_color": "#111111",
+  "theme_color": "#111111",
+  "description": "Quincaillerie La Solution - SOPE NABY Pape GADIAGA - Marché Sandaga - Livraison Gratuite - 77 322 20 56",
   "icons": [
     {
       "src": "icon-192.png",
@@ -15,8 +15,7 @@
     {
       "src": "icon-512.png",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "type": "image/png"
     }
   ]
 }
